@@ -1,0 +1,14 @@
+{
+  "before": null,
+  "after": {
+    "id": 101,
+    "name": "Rahul",
+    "balance": 5000
+  },
+  "op": "r",
+  "source": {
+    "db": "banking",
+    "table": "customer"
+  },
+  "ts_ms": 1795500000000
+}
